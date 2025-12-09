@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Milano Pizzeria and Restaurant | Home Page | Staten Island, NY</title>
+    <meta name="description" content="BUSINESS_NAME: Cafe Milano Pizzeria and Restaurant">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="font-body">
+    <!-- Header -->
+    <header class="bg-white shadow-lg fixed w-full z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <img src="logo.png" alt="Cafe Milano Pizzeria and Restaurant" class="h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+                        <a href="#about" class="text-gray-900 hover:text-primary transition-colors duration-200 font-medium">About</a>
+                        <a href="#menu" class="text-gray-900 hover:text-primary transition-colors duration-200 font-medium">Menu</a>
+                        <a href="#services" class="text-gray-900 hover:text-primary transition-colors duration-200 font-medium">Services</a>
+                        <a href="#contact" class="text-gray-900 hover:text-primary transition-colors duration-200 font-medium">Contact</a>
+                        <a href="tel:(718)720-1313" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-red-700 transition-colors duration-200 font-medium">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-900 hover:text-primary focus:outline-none focus:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                    <a href="#home" class="block px-3 py-2 text-gray-900 hover:text-primary transition-colors duration-200">Home</a>
+                    <a href="#about" class="block px-3 py-2 text-gray-900 hover:text-primary transition-colors duration-200">About</a>
+                    <a href="#menu" class="block px-3 py-2 text-gray-900 hover:text-primary transition-colors duration-200">Menu</a>
+                    <a href="#services" class="block px-3 py-2 text-gray-900 hover:text-primary transition-colors duration-200">Services</a>
+                    <a href="#contact" class="block px-3 py-2 text-gray-900 hover:text-primary transition-colors duration-200">Contact</a>
+                    <a href="tel:(718)720-1313" class="block mx-3 mt-4 bg-primary text-white px-4 py-2 rounded-full text-center hover:bg-red-700 transition-colors duration-200">Order Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section - Split Screen -->
+    <section id="home" class="pt-20 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content Left -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
+                            Best Italian
+                            <span class="text-primary">Pizzeria</span>
+                            in Town
+                        </h1>
+                        <p class="text-xl text-gray-700 leading-relaxed max-w-lg">
+                            Best Italian pizzeria in town with over 30 years of experience serving authentic Italian cuisine and fresh pizza daily.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:(718)720-1313" class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-red-700 transition-all duration-300 transform hover:scale-105 text-center shadow-lg">
+                            <i class="fas fa-phone mr-2"></i>
+                            Order Now
+                        </a>
+                        <a href="#menu" class="border-2 border-primary text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300 text-center">
+                            View Menu
+                        </a>
+                    </div>
+
+                    <!-- Quick Info -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary">30+</div>
+                            <div class="text-sm text-gray-900">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary">Fast</div>
+                            <div class="text-sm text-gray-900">Delivery</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary">Fresh</div>
+                            <div class="text-sm text-gray-900">Daily</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Right -->
+                <div class="relative lg:order-last">
+                    <div class="relative h-96 lg:h-full lg:min-h-[600px] rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="hero-v2.jpg" alt="Delicious Italian pizza and cuisine" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                    </div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -top-6 -left-6 bg-accent text-white px-6 py-4 rounded-full shadow-lg transform rotate-12">
+                        <div class="text-center -rotate-12">
+                            <div class="text-sm font-semibold">Since</div>
+                            <div class="text-2xl font-bold">1993</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Our Story</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
+                    Cafe Milano has been serving Staten Island since 1993 with delicious pizza and homemade Italian food. We pride ourselves on friendly service, fast delivery, and maintaining the quality and freshness that has made us a neighborhood favorite for decades.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="font-heading text-3xl font-bold text-gray-900">Three Decades of Excellence</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Cafe Milano first opened its doors on Staten Island in 1993, founded by John Lucchese and Eric Stropoli who have worked hard to maintain quality and freshness.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Great homemade Italian food combined with a comfortable and casual atmosphere is their recipe for success, and they look forward to serving Staten Island for many years to come.
+                    </p>
+                    
+                    <div class="flex items-center space-x-6 pt-4">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mb-2">
+                                <i class="fas fa-award text-2xl"></i>
+                            </div>
+                            <div class="text-sm font-semibold text-gray-900">Quality</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center mb-2">
+                                <i class="fas fa-heart text-2xl"></i>
+                            </div>
+                            <div class="text-sm font-semibold text-gray-900">Passion</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-accent text-white rounded-full flex items-center justify-center mb-2">
+                                <i class="fas fa-users text-2xl"></i>
+                            </div>
+                            <div class="text-sm font-semibold text-gray-900">Community</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-primary text-xl"></i>
+                                <span class="text-gray-800">Authentic Italian recipes</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-primary text-xl"></i>
+                                <span class="text-gray-800">Fresh ingredients daily</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-primary text-xl"></i>
+                                <span class="text-gray-800">Family-owned & operated</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-primary text-xl"></i>
+                                <span class="text-gray-800">Neighborhood favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Our Services</h2>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                    Multiple ways to enjoy our authentic Italian cuisine with convenient options for every occasion.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-utensils text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4">Dine In</h3>
+                    <p class="text-gray-700">Enjoy our comfortable and casual atmosphere with family and friends in our welcoming restaurant.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-car text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4">Fast Delivery</h3>
+                    <p class="text-gray-700">Quick and reliable delivery service bringing our delicious Italian food right to your door.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-accent text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shopping-bag text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4">Take Out</h3>
+                    <p class="text-gray-700">Perfect for busy schedules - order ahead and pick up your fresh, hot meal on your time.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-pizza-slice text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-gray-900 mb-4">Fresh Daily</h3>
+                    <p class="text-gray-700">Over 30 years of experience creating authentic Italian specialties and fresh pizza every single day.</p>
+                </div>
+            </div>
+
+            <!-- Additional Features -->
+            <div class="mt-16 bg-primary text-white rounded-3xl p-12">
+                <div class="text-center mb-12">
+                    <h3 class="font-heading text-3xl font-bold mb-4">Why Choose Cafe Milano?</h3>
+                    <p class="text-white text-lg max-w-2xl mx-auto">
+                        Decades of experience combined with authentic recipes and friendly service make us Staten Island's favorite Italian destination.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold mb-2">30+</div>
+                        <div class="text-white">Years of Experience</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold mb-2">100%</div>
+                        <div class="text-white">Fresh Ingredients</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold mb-2">Fast</div>
+                        <div class="text-white">Friendly Service</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold mb-2">Local</div>
+                        <div class="text-white">Neighborhood Favorite</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <div class="space-y-8">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-white">
+                    Ready to Taste
+                    <span class="text-primary">Authentic Italy?</span>
+                </h2>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto leading-relaxed">
+                    Experience over 30 years of Italian culinary excellence. Call us now for fast delivery, takeout, or to reserve your table for an unforgettable dining experience.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <a href="tel:(718)720-1313" class="bg-primary text-white px-10 py-4 rounded-full text-xl font-semibold hover:bg-red-700 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                        <i class="fas fa-phone mr-3"></i>
+                        Call (718) 720-1313
+                    </a>
+                    <div class="text-white">
+                        <div class="text-lg font-semibold">401 Forest Ave</div>
+                        <div class="text-gray-700">Staten Island, NY 10310</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Column -->
+                <div class="lg:col-span-1">
+                    <img src="logo.png" alt="Cafe Milano Pizzeria and Restaurant" class="h-12 w-auto mb-6 filter brightness-0 invert">
+                    <p class="text-gray-200 mb-6 leading-relaxed">
+                        Staten Island's favorite Italian restaurant since 1993, serving authentic cuisine with passion and quality.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-200 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-200 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-yelp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-200 hover:text-white transition-colors duration-200">Home</a></li>
+                        <li><a href="#about" class="text-gray-200 hover:text-white transition-colors duration-200">About Us</a></li>
+                        <li><a href="#menu" class="text-gray-200 hover:text-white transition-colors duration-200">Menu</a></li>
+                        <li><a href="#services" class="text-gray-200 hover:text-white transition-colors duration-200">Services</a></li>
+                        <li><a href="#contact" class="text-gray-200 hover:text-white transition-colors duration-200">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-6">Our Services</h3>
+                    <ul class="space-y-3">
+                        <li class="text-gray-200">Dine In</li>
+                        <li class="text-gray-200">Fast Delivery</li>
+                        <li class="text-gray-200">Take Out</li>
+                        <li class="text-gray-200">Catering</li>
+                        <li class="text-gray-200">Private Events</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-6">Contact Info</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                            <div>
+                                <div class="text-white font-semibold">Address</div>
+                                <div class="text-gray-200">401 Forest Ave<br>Staten Island, NY 10310</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-phone text-primary"></i>
+                            <div>
+                                <div class="text-white font-semibold">Phone</div>
+                                <a href="tel:(718)720-1313" class="text-gray-200 hover:text-white transition-colors duration-200">(718) 720-1313</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-primary"></i>
+                            <div>
+                                <div class="text-white font-semibold">Hours</div>
+                                <div class="text-gray-200">Daily 11AM - 10PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-200 text-sm">
+                        © 2024 Cafe Milano Pizzeria and Restaurant. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-200 hover:text-white text-sm transition-colors duration-200">Privacy Policy</a>
+                        <a href="#" class="text-gray-200 hover:text-white text-sm transition-colors duration-200">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+    });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+</body>
+</html>
